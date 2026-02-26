@@ -1,0 +1,13 @@
+# Runtime artifacts
+logs/
+evidence/
+runtime/
+node_modules/
+
+# Local/private config variants
+config/selectors.local.json
+config/*.local.json
+
+# Local env files
+.env
+.env.local

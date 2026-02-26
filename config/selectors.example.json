@@ -1,0 +1,71 @@
+{
+  "target_url": "https://visas-immigration.service.gov.uk/resumeApplicationInProgressWarning/REPLACE_ME",
+  "resume_entry_selectors": [
+    "button:has-text('Resume my old application')",
+    "a:has-text('Resume my old application')",
+    "text=Resume my old application"
+  ],
+  "password_input_selectors": [
+    "input[type='password']"
+  ],
+  "auth_continue_selectors": [
+    "button[type='submit']",
+    "button:has-text('Continue')",
+    "button:has-text('Sign in')"
+  ],
+  "pay_nav_selectors": [
+    "a:has-text('6. Pay')",
+    "a:has-text('Pay')"
+  ],
+  "slot_selectors": [
+    "text=Priority",
+    "text=Super Priority",
+    "text=Fast decision",
+    "text=\u00a3500",
+    "[data-test='priority-option']",
+    "[aria-label*='priority']"
+  ],
+  "blocked_selectors": {
+    "login": [
+      "form[action*='login']",
+      "input[type='password']"
+    ],
+    "captcha": [
+      "iframe[src*='recaptcha']",
+      "text=I am not a robot",
+      "text=CAPTCHA"
+    ],
+    "error": [
+      "text=Something went wrong",
+      "text=Service unavailable",
+      "text=temporarily unavailable"
+    ]
+  },
+  "keywords": [
+    "Priority",
+    "Super Priority",
+    "Fast decision",
+    "\u00a3500"
+  ],
+  "blocked_keywords": [
+    "captcha",
+    "session expired",
+    "sign in",
+    "log in",
+    "service unavailable",
+    "something went wrong"
+  ],
+  "poll_interval_seconds": 60,
+  "timeout_minutes": 30,
+  "show_edit_answers_selectors": [
+    "a:has-text('Show and edit answers')",
+    "a:has-text('Hide your answers')"
+  ],
+  "service_change_selectors": [
+    "a[href*='payment.serviceOption']"
+  ],
+  "choose_service_markers": [
+    "h1:has-text('Choose a service')",
+    "button:has-text('Save and continue')"
+  ]
+}
